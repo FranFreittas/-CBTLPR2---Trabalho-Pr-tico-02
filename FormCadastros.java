@@ -1,20 +1,18 @@
-//ALUNOS: LARYSSA BARBOSA SOARES E MELISSA ESCARMELOTO GUEDES
-
-import java.util.UUID; // gera id unico
-import java.awt.*;  // biblioteca para interface/componentes
-import java.awt.event.*; // eventos (cliques, janelas)
-import java.util.ArrayList; // listas
+import java.util.UUID; 
+import java.awt.*;  
+import java.awt.event.*; 
+import java.util.ArrayList; 
 import java.util.List;
-import javax.swing.JOptionPane; // para mostrar mensagem
+import javax.swing.JOptionPane; 
 
-// ATIVIDADE A
+
 class Aluno {
-    private UUID uuid; // private protege os dados
+    private UUID uuid; 
     private String nome;
     private int idade;
     private String endereco;
 
-    public Aluno(String nome, int idade, String endereco) { // inicia atributos
+    public Aluno(String nome, int idade, String endereco) { 
         this.uuid = UUID.randomUUID();
         this.nome = nome;
         this.idade = idade;
@@ -31,7 +29,7 @@ class Aluno {
 }
 
 // ATIVIDADE B
-public class FormCadastros extends Frame implements ActionListener { // para fazer eventos
+public class FormCadastros extends Frame implements ActionListener { 
     private Label lblNome = new Label("Nome:");
     private Label lblIdade = new Label("Idade:");
     private Label lblEndereco = new Label("Endereco:");
@@ -127,3 +125,4 @@ public class FormCadastros extends Frame implements ActionListener { // para faz
 
     //ATIVIDADE C
 }
+
